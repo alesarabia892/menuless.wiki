@@ -68,5 +68,3 @@ Personalización: cada usuario ve la app adaptada a sus necesidades.
 
 Menuless no significa eliminar interfaces gráficas, sino redefinir el rol del menú: de estructura rígida a asistente conversacional y contextual.
 En el futuro, las apps Menuless serán percibidas como asistentes inteligentes más que como catálogos de opciones.
-
-👉 Con esto ya tendrías un documento fundacional que puedes subir a GitHub/Medium como Menuless Manifesto + Technical Whitepaper.
